@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
-import { Code2, Cpu, Globe, Layers, X } from 'lucide-react';
+import { Code2, Cpu, GitBranch, Globe, X } from 'lucide-react';
 import {
   SKILL_CATEGORIES,
   type SkillCategory,
@@ -24,7 +24,7 @@ const CATEGORY_ICON = {
   programming: Code2,
   gamedev: Cpu,
   multiplayer: Globe,
-  'arvr-tools': Layers,
+  'version-control': GitBranch,
 } as const;
 
 /**

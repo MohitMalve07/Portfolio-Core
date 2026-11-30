@@ -2,7 +2,7 @@ export type SkillCategoryId =
   | 'programming'
   | 'gamedev'
   | 'multiplayer'
-  | 'arvr-tools';
+  | 'version-control';
 
 export interface SkillNodeLabel {
   id: string;
@@ -135,31 +135,41 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     ],
   },
   {
-    id: 'arvr-tools',
-    title: 'AR / VR & Tools',
-    plaqueLabel: 'AR / VR & TOOLS',
+    id: 'version-control',
+    title: 'Version Control',
+    plaqueLabel: 'VERSION CONTROL',
     plaquePosition: [0.287, 0.084, 0.031],
     hitboxCenter: [0.255, 0.168, 0.042],
     hitboxSize: [0.41, 0.21],
     quadrantBounds: { xMin: 0.05, xMax: 0.46, yMin: 0.05, yMax: 0.28 },
     summary:
-      'Spatial AR/VR prototyping with AR Foundation and Vuforia alongside modern development workflows using Git, Docker, and AWS.',
-    skills: ['AR Foundation', 'Vuforia', 'Git', 'Docker', 'AWS'],
+      'Source control, branching, and collaborative project workflows for Unity repositories using Git, GitHub, and Unity Version Control.',
+    skills: ['Git', 'GitHub', 'Unity Version Control'],
     relatedProjects: [
-      'Smart Cookie Rewards',
-      'AI-based Web App for Diet Planning and Recipe Generation',
+      'Crash Course!',
+      'Circuit Circus',
+      '3D Chess Prototype',
+      'Peblo',
     ],
     nodes: [
       {
-        id: 'ar-foundation',
-        label: 'AR Foundation',
+        id: 'git',
+        label: 'Git',
         position: [0.205, 0.244, 0.036],
         align: 'right',
       },
-      { id: 'vuforia', label: 'Vuforia', position: [0.305, 0.244, 0.036], align: 'left' },
-      { id: 'git', label: 'Git', position: [0.145, 0.194, 0.036], align: 'right' },
-      { id: 'docker', label: 'Docker', position: [0.145, 0.164, 0.036], align: 'right' },
-      { id: 'aws', label: 'AWS', position: [0.162, 0.118, 0.036], align: 'right' },
+      {
+        id: 'github',
+        label: 'GitHub',
+        position: [0.305, 0.244, 0.036],
+        align: 'left',
+      },
+      {
+        id: 'unity-vc',
+        label: 'Unity Version\nControl',
+        position: [0.162, 0.155, 0.036],
+        align: 'right',
+      },
     ],
   },
 ];

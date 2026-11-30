@@ -53,7 +53,7 @@ export function SkillTreeModel({
       programming: [],
       gamedev: [],
       multiplayer: [],
-      'arvr-tools': [],
+      'version-control': [],
     };
     return map;
   }, []);

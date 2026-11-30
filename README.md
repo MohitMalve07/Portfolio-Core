@@ -11,7 +11,7 @@ Instead of a conventional scrolling webpage, every section of the portfolio is a
 1. **About Me (`BackWall_Corkboard`):** Zooms smoothly into the wall corkboard and presents an animated pinned ivory note card with background and education highlights.
 2. **Experience (`Trophy_Shelf_Collection`):** Inspects four raycastable trophies and awards on the upper shelf with world-space shader emphasis (**Peblo**, **Smart Cookie Rewards**, **Unity Certified Associate: Programmer**, and **IJFMR Publication**).
 3. **Projects (`Projects_optimized.glb`):** Isolates three clickable collectible models displayed on top of the workstation desk — **Van** (*Crash Course!*), **Chess Clock** (*3D Chess Prototype*), and **Racing Kart** (*Circuit Circus*) — linked to live itch.io demos and source repositories.
-4. **Skills (`Skill_Tree_optimized.glb`):** Frames a wall-mounted 3D Skill Tree above the bed overlaid with 3D labels and interactive category branches (**Programming**, **Game Development**, **Multiplayer**, and **AR / VR & Tools**).
+4. **Skills (`Skill_Tree_optimized.glb`):** Frames a wall-mounted 3D Skill Tree above the bed overlaid with 3D labels and interactive category branches (**Programming**, **Game Development**, **Multiplayer**, and **Version Control**).
 5. **Contact (`LetterBox_optimized.glb`):** Clickable fireplace mantel mailbox beside the lantern that reveals an animated parchment **Let's Connect!** letter connected asynchronously to Formspree (`VITE_FORMSPREE_ENDPOINT`).
 
 ---
