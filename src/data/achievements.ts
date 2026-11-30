@@ -30,10 +30,10 @@ export const TROPHY_ACHIEVEMENTS: TrophyAchievement[] = [
     category: 'Experience',
     title: 'Peblo',
     subtitle: 'Unity Game Developer Intern, Remote',
-    periodLabel: 'February 2026 – Present',
+    periodLabel: 'February 2026 – November 2026',
     details: [
-      'Develop gameplay features and UI systems for interactive educational games built in Unity.',
-      'Integrate assets and gameplay mechanics, working with the team on implementation and testing.',
+      'Developed gameplay features and UI systems for interactive educational games built in Unity.',
+      'Integrated assets and gameplay mechanics, working with the team on implementation and testing.',
     ],
     bounds: {
       xMin: 2.206,
