@@ -151,6 +151,19 @@ export function Workshop2DFallback({
                       ))}
                     </ul>
                   )}
+                  {item.websiteUrl && (
+                    <div className="mt-3 pt-1">
+                      <a
+                        href={item.websiteUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="wood-plank-active inline-flex items-center gap-1.5 rounded-lg border border-[#ffd47a] px-3.5 py-2 text-[13px] font-bold text-[#fff8e8] transition hover:brightness-110 md:px-3 md:py-1.5 md:text-xs"
+                      >
+                        <span>{item.websiteLabel ?? 'Visit Website'}</span>
+                        <ExternalLink className="h-3.5 w-3.5 md:h-3 md:w-3" />
+                      </a>
+                    </div>
+                  )}
                 </article>
               ))}
             </div>

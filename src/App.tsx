@@ -126,7 +126,7 @@ export function App() {
     lastAutoSectionRef.current = arrivedSection;
 
     if (arrivedSection === 'experience' && !selectedTrophyId) {
-      selectTrophy('peblo', false);
+      selectTrophy('naileditbro', false);
     } else if (arrivedSection === 'projects' && !selectedProjectId) {
       selectProject('crash-course', false);
     } else if (arrivedSection === 'skills' && !selectedSkillCategoryId) {

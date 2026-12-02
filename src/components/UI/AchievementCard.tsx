@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
-import { Award, BookOpen, Briefcase, Trophy, X } from 'lucide-react';
+import { Award, BookOpen, Briefcase, ExternalLink, Trophy, X } from 'lucide-react';
 import {
   TROPHY_ACHIEVEMENTS,
   type TrophyAchievement,
@@ -143,6 +143,18 @@ export function AchievementCard({
                   </li>
                 ))}
               </ul>
+            )}
+
+            {achievement.websiteUrl && (
+              <a
+                href={achievement.websiteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="wood-plank-active inline-flex items-center gap-1.5 rounded-lg border border-[#ffd47a] px-3.5 py-2 text-[13px] font-bold text-[#fff8e8] transition hover:brightness-110 md:px-3 md:py-1.5 md:text-xs"
+              >
+                <span>{achievement.websiteLabel ?? 'Visit Website'}</span>
+                <ExternalLink className="h-3.5 w-3.5 md:h-3 md:w-3" />
+              </a>
             )}
           </div>
         </div>

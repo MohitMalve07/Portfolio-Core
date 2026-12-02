@@ -1,4 +1,9 @@
-export type TrophyId = 'peblo' | 'smart-cookie' | 'unity-cert' | 'publication';
+export type TrophyId =
+  | 'naileditbro'
+  | 'peblo'
+  | 'smart-cookie'
+  | 'unity-cert'
+  | 'publication';
 
 export interface TrophyBounds {
   xMin: number;
@@ -17,6 +22,8 @@ export interface TrophyAchievement {
   subtitle?: string;
   periodLabel: string;
   details: string[];
+  websiteUrl?: string;
+  websiteLabel?: string;
   /** Exact world-space bounds derived from Trophy_Shelf_Collection in the GLB. */
   bounds: TrophyBounds;
   center: [number, number, number];
@@ -25,8 +32,32 @@ export interface TrophyAchievement {
 
 export const TROPHY_ACHIEVEMENTS: TrophyAchievement[] = [
   {
+    id: 'naileditbro',
+    trophyLabel: 'Trophy 1 — Naileditbro',
+    category: 'Experience',
+    title: 'Naileditbro',
+    subtitle: 'Co-Founder, Digital & Game Services Agency',
+    periodLabel: 'November 2026 – Present',
+    details: [
+      'Co-founded a 4-person service agency building custom websites, games, and interactive digital solutions.',
+      'Lead game development and technical implementation across client projects.',
+    ],
+    websiteUrl: 'https://www.naileditbro.com/',
+    websiteLabel: 'Visit naileditbro.com',
+    bounds: {
+      xMin: 2.21,
+      xMax: 2.305,
+      yMin: 2.125,
+      yMax: 2.275,
+      zMin: -0.275,
+      zMax: -0.16,
+    },
+    center: [2.258, 2.2, -0.218],
+    size: [0.11, 0.16, 0.115],
+  },
+  {
     id: 'peblo',
-    trophyLabel: 'Trophy 1 — Peblo',
+    trophyLabel: 'Trophy 2 — Peblo',
     category: 'Experience',
     title: 'Peblo',
     subtitle: 'Unity Game Developer Intern, Remote',
@@ -48,7 +79,7 @@ export const TROPHY_ACHIEVEMENTS: TrophyAchievement[] = [
   },
   {
     id: 'smart-cookie',
-    trophyLabel: 'Trophy 2 — Smart Cookie Rewards',
+    trophyLabel: 'Trophy 3 — Smart Cookie Rewards',
     category: 'Experience',
     title: 'Smart Cookie Rewards',
     subtitle: 'Game Developer Intern, Pune',
@@ -70,7 +101,7 @@ export const TROPHY_ACHIEVEMENTS: TrophyAchievement[] = [
   },
   {
     id: 'unity-cert',
-    trophyLabel: 'Trophy 3 — Unity Certification',
+    trophyLabel: 'Trophy 4 — Unity Certification',
     category: 'Certification',
     title: 'Unity Certified Associate: Programmer',
     subtitle: 'Unity Certification',
@@ -89,7 +120,7 @@ export const TROPHY_ACHIEVEMENTS: TrophyAchievement[] = [
   },
   {
     id: 'publication',
-    trophyLabel: 'Trophy 4 — Publication',
+    trophyLabel: 'Trophy 5 — Publication',
     category: 'Publication',
     title: 'AI-based Web App for Diet Planning and Recipe Generation',
     subtitle: 'Published in: IJFMR',
